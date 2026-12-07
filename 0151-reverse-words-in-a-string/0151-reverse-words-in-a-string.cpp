@@ -21,7 +21,7 @@ public:
         
         reverse(v.begin(),v.end());
         string ans;
-        for(string x : v){
+        for(const string& x : v){
             ans += x + " ";
             
         }
